@@ -1,0 +1,106 @@
+body{
+  background-color: #F1EFEA;
+  color: #292929;
+  font-family: arial;
+  max-width: 1200px;
+  margin: 0 auto;
+  }
+.htm{
+  background-color: #222222;
+  color: #F5F5F5;
+  font-size: 42px;
+  padding: 35px;
+  text-align: center;
+}
+.hist{
+  font-size: 18px;
+}
+.ht{
+  display: flex;
+  gap: 25px
+}
+.ht a:hover{
+  color: #FFD700;
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.card{
+  width: 260px;
+  background-color: #FFFFFF;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: #D3D3D3;
+  margin: 10px;
+}
+.bigimg{
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  }
+.h2{
+  font-size: 22px;
+}
+.pos{
+  font-size: 15px;
+}
+.supercard{
+  background-color: #FAFAFA;
+  padding: 25px;
+  border-radius: 10px;
+  #hlam{
+    font-size: 28px;
+}
+  line-height: 1.6;
+  flex: 1;
+  align-items: center;
+  .bigimg{
+    max-width: 500px;
+  }
+}
+table{
+  width: 100%;
+  border-collapse: collapse;
+  }
+th,td{
+  border: 1px solid;
+  padding: 12px;
+  text-align: left;
+  }
+th{
+  background-color: #333333;
+  color: #FFFFFF;
+}
+td{
+  background-color: #FFFFFF;
+  color: #000000;
+}
+@media (max-width: 600px) {
+  h1{
+    font-size: 28px;
+  }
+  ol{
+    display: flex;
+    flex-direction: column;
+  }
+  .cards{
+    display: flex;
+    flex-direction: column;
+  }
+  img, .bigimg{
+    max-width: 100%;
+    height: auto;
+  }
+  .supercard{
+    flex-direction: column;
+  }
+  .card, .supercard, .upp{
+    padding: 15px;
+  }
+  .table-wrapper{
+    overflow-x: auto;
+  }
+}
